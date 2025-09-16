@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Focus_Linq.Domaine.Core\Focus_Linq.Domaine.Core.csproj" />
+    <ProjectReference Include="..\Focus_Linq.Infrastructure.Core\Focus_Linq.Infrastructure.Core.csproj" />
+  </ItemGroup>
+
+</Project>
